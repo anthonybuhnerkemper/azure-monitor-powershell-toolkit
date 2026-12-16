@@ -1,0 +1,4 @@
+ResourceId,Name,ResourceGroup,Note
+/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-monitor-prod/providers/Microsoft.Insights/metricAlerts/alert-vm-contoso-web01-cpu,,,Web tier rebuild
+,alert-sql-contoso-dtu-high,rg-monitor-prod,Database move
+,alert-test-heartbeat,,Old test rule
